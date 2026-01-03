@@ -1,0 +1,74 @@
+@import url("./reset.css");
+@import url("./layout.css");
+@import url("./components.css");
+
+:root {
+    --brand-color: #60A5FA;
+    --brand-color-dark: #1D4ED8;
+    --brand-dark: #0F172A;
+    --stroke-color: #1E293B;
+    --text-color-primary: #F1F5Ff;
+    --text-color-secundary: #cbd5e1;
+}
+body{
+    background: var(--brand-dark);
+    color: var(--text-color-primary);
+}
+
+i{
+    font-size: 2.0rem;
+}
+html {
+    font-family: "Archivo Black", sans-serif;
+    font-size: 62.5%;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1 {
+    font-size: 5.4rem;
+}
+
+h2 {
+    font-size: 2.4rem;
+}
+
+.display-none{
+    display: none;
+}
+
+.header-main div{
+    display: flex;
+}
+.nav-header {
+    margin-top: 2.6rem;
+}
+.nav-header ul{
+    position: relative;
+}
+.nav-header ul li a{
+    display: block;
+    width: max-content;
+    color: var(--text-color-secundary);
+}
+
+.nav-header ul::before{
+    content: '';
+     width: 100%;
+     border: 0.2px solid var(--text-color-secundary);
+     opacity: 0.1;
+     position: absolute;
+     top: -1.4rem;
+}
+
+.nav-header ul::after{
+    content: '';
+    width: 100%;
+    border: 1px solid var(--text-color-secundary);
+    opacity: calc(0.1);
+    position: absolute;
+    top: 2rem;
+}
+

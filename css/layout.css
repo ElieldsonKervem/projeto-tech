@@ -1,0 +1,191 @@
+
+
+#app{
+    padding: 1rem;
+    overflow-x: hidden;
+}
+
+
+header{
+    display: flex;
+    flex-direction: column;
+}
+
+.header-main div {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.d-flex-row h3{
+    font-size: 1.5rem;
+    color: var(--brand-color);
+}
+
+.nav-header{
+    margin-top: 1.6rem;
+    margin-bottom: 1.6rem;
+}
+
+.nav-header ul{
+    gap: 4rem;
+}
+
+.heghlight-text{
+    font-size: 2.4rem;
+    line-height: 145%;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;    
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    padding: 0 1.8rem;
+    text-align: left;
+}
+.legend-top{
+    position: absolute;
+    bottom: 11rem;
+    left: 1rem;
+    width: 7.2rem;
+    background: var(--brand-color-dark);
+    padding: 0.4rem;
+    text-align: center;
+    border-radius: 1rem;
+}
+
+.content-grid{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    align-items: center;
+    text-align: center;
+}
+
+.content-grid .d-flex-row{
+    margin-top: 11rem;
+}
+.news-grid-1 .heghlight-text,.news-grid-2 .heghlight-text, .news-grid-3 .heghlight-text,.news-grid-4 .heghlight-text{
+    text-align: left;
+    padding: 0 1.8rem 0 0;
+    font-size: 1.6rem;
+    margin-top: 1rem;
+}
+
+.news-grid-1,.news-grid-2,.news-grid-3,.news-grid-4{
+    margin-bottom: 2.4rem;
+}
+
+
+.p-relative{
+    position: relative;
+}
+.ph-arrow-right{
+    font-size: 0.8rem;
+}
+
+.legend-left-top{
+    position: absolute;
+    background: var(--brand-color-dark);
+    padding: 1rem;
+    border-radius: 0.4rem;
+    top: 1rem;
+    left: 0.6rem;
+}
+.container-news{
+    position: relative;
+}
+
+.container .d-flex-row li{
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.container .d-flex-row li a,span{
+    color: var(--text-color-secundary);
+}
+
+.m-left{
+    margin-left: 1rem;
+}
+
+.container .news-cards{
+    padding: 0 ;
+    margin-top: 1rem;
+}
+
+.legend-center{
+  position: absolute;
+  padding: 0.6rem;
+  background: var(--brand-color-dark);
+  top: -2.5rem;
+  border-radius: 0.5rem;
+}
+
+.div-item-1,.div-item-2,.div-item-3,.div-item-4{
+    display: grid;
+    margin-top: 4rem;
+    grid-template-columns: 1fr 2fr;
+    position: relative;
+}
+.div-item-1 div h2,.div-item-2 div h2,.div-item-3 div h2,.div-item-4 div h2{
+    font-size: 1.5rem;
+    padding: 0;
+    
+}
+
+.div-item-1 div p{
+    font-size: 1rem;
+    color: var(--text-color-secundary);
+    margin-top: 1rem;
+    line-height: 145%;
+}
+
+.clamp-text{
+     display: -webkit-box;
+    -webkit-line-clamp: 3;    
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-align: left;
+}
+
+.ads-container{
+    position: relative;
+}
+.ads-container .ph-x{
+   position: absolute;
+   right: 1rem;
+}
+
+.see-more ul li a {
+    color: var(--text-color-secundary);
+}
+
+.grid-see-more div{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    gap: 1rem;
+    
+}
+
+
+.grid-see-more div h2{
+    width: fit-content;
+    font-size: 1.6rem;
+   
+}
+
+.grid-see-more div{
+    margin: 2.8rem 0 2.8rem 0 ;
+    align-items: center;
+}
+
+.display-grid.p-relative div legend{
+    top: -0.5rem;
+    left: 10rem;
+}
+
+.p-relative div legend{
+    top: -0.5rem;
+    left: 10rem;
+}
