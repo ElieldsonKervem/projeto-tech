@@ -189,3 +189,154 @@ header{
     top: -0.5rem;
     left: 10rem;
 }
+
+
+
+@media(min-width: 768px) {
+    #app {
+        padding: 2rem 1rem !important;
+        max-width: 1450px;
+        margin: 0 auto;
+    }
+
+    .nav-header ul {
+        justify-content: space-between;
+    }
+
+    main .grid-template {
+        display: grid;
+        gap: 1.5rem; 
+        grid-template-columns: 1.5fr 1.5fr 1fr 1fr;
+        grid-template-areas:
+            "destaque destaque card2 card3"
+            "destaque destaque card4 card5";
+    }
+
+    
+    
+   
+    main .grid-template .card-heghlight {
+        grid-area: destaque;
+        height: 100%; 
+        background: url(../assets/imgs/hero-xl.png);
+        background-position: center;
+        background-size: cover;
+    }
+    
+    main .grid-template .card-heghlight .heghlight-text{
+        padding: 1rem 5rem 1rem 4rem;
+    }
+
+    main .grid-template .card-one {
+        grid-area: card2;
+    }
+    
+    main .grid-template .card-two {
+        grid-area: card3;
+    }
+    
+    main .grid-template .card-tree { 
+        grid-area: card4;
+    }
+    
+    main .grid-template .card-fourty {
+        grid-area: card5;
+    }
+     
+    
+
+    .content div  .content-grid {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        margin-top: 3rem;
+        align-items: baseline;
+    }
+
+
+.news-cards.grid-template{
+    display: grid;
+    grid-template-areas: 
+     "area-1"
+     "area-2"
+     "area-3"
+     "area-4"
+    ;
+}
+.div-item-1,.div-item-2,.div-item-3,.div-item-4{
+    
+    grid-area: area-1;
+    width: 65.8rem;
+    display: flex;
+    gap: 8.4rem;
+    flex-direction: row-reverse;
+    align-items: center;
+}
+
+.div-item-2{
+      grid-area: area-2;
+}
+
+.div-item-3{
+      grid-area: area-3;
+}
+
+.div-item-4{
+      grid-area: area-4;
+}
+.div-item-1 img, .div-item-2 img, .div-item-3 img,.div-item-4 img{
+   width: 17.6rem;
+   height: 17.6rem;
+}
+
+
+.div-item-1 div .legend-center{
+    top: -1.8rem;
+}
+
+.div-item-2 div .legend-center,.div-item-3 div .legend-center,.div-item-4 div .legend-center{
+    top: -0.5rem;
+}
+
+
+.div-item-1 div .clamp-text,.div-item-2 div .clamp-text, .div-item-3 div .clamp-text,.div-item-4 div .clamp-text{
+        display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-align: left;
+}
+
+.ads-container{
+    position: absolute;
+    right: 3.4rem;
+    top: 95rem;
+}
+
+.ads-container img{
+    width: 60.4rem
+}
+
+.grid-see-more.div-before{
+      position: absolute;
+      display: flex;
+      flex-direction: column;
+      right: 18rem;
+      width: 44.8rem;
+      top: 135rem;
+}
+
+.grid-see-more.div-before img{
+    width: 7.2rem;
+    height: 7.2rem;
+}
+
+.grid-see-more.div-before div .clamp-text{
+    -webkit-line-clamp:5;
+    width: 40rem;
+}
+
+.d-none{
+    display: none !important;
+}
+
+
+}
